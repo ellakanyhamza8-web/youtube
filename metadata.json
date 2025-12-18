@@ -1,0 +1,8 @@
+{
+  "name": "GeminiTube - AI Video Discovery",
+  "description": "A YouTube-like video discovery platform powered by Gemini to curate and recommend the latest trending content across various categories.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
